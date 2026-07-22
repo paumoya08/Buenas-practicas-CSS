@@ -1,0 +1,38 @@
+/* 
+Analicen el siguiente código CSS de abajo. 
+Identifiquen al menos 5 aspectos que no cumplen 
+con las buenas prácticas de CSS 
+como formato, organización, etc,
+y propongan cómo los mejorarían. 
+*/
+
+.rojo{
+color:red;
+margin-top:20px;
+font-size:18px;
+padding:10px;
+margin-bottom:20px;
+}
+
+.grande{
+font-size:40px;
+}
+
+/* Color azul */
+.boton{
+background:blue;
+color:white;
+}
+
+/* Texto negro */
+.texto{
+color:black;
+}
+
+.card{
+margin-right:20px;
+}
+
+.card2{
+margin-right:20px;
+}
